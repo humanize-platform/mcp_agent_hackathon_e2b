@@ -1,0 +1,7 @@
+e2b==2.4.0
+openai
+openai-agents
+python-dotenv
+black
+requests
+gradio
